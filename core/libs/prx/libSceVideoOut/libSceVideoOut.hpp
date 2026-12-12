@@ -7,5 +7,3 @@
 #include "prx/libSceVideoOut/include/InventoryExports.hpp"
 #include "prx/libSceVideoOut/include/LegacyExports.hpp"
 #include "prx/libSceVideoOut/include/LaterExports.hpp"
-
-// Contribution update: optimized video out flip rate bounds checking.
